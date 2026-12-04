@@ -1,0 +1,164 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  background: #f5f7fb;
+  color: #101828;
+  min-height: 100vh;
+}
+
+.layout-login {
+  display: flex;
+  min-height: 100vh;
+}
+
+.painel-marca {
+  flex: 1;
+  background: #102a56;
+  color: #ffffff;
+  padding: 48px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.painel-marca h2 {
+  font-size: 2.2rem;
+  line-height: 1.2;
+}
+
+.painel-marca span {
+  font-weight: 700;
+  opacity: 0.85;
+}
+
+@media (max-width: 768px) {
+  .painel-marca {
+    display: none;
+  }
+}
+
+.container-form {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.card-form {
+  width: 100%;
+  max-width: 420px;
+  background: #ffffff;
+  padding: 32px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(16, 24, 40, 0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.card-cadastro {
+  max-width: 640px;
+}
+
+.grid-cadastro {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+@media (max-width: 600px) {
+  .grid-cadastro {
+    grid-template-columns: 1fr;
+  }
+}
+
+.campo {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.campo label {
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.input {
+  padding: 12px 14px;
+  border: 2px solid #c9d5ec;
+  border-radius: 8px;
+  font-size: 1rem;
+  outline: none;
+}
+
+.input:focus {
+  border-color: #155eef;
+}
+
+.input-erro {
+  border-color: #d92d20;
+  background: #fdf0ee;
+}
+
+.msg-erro {
+  color: #b42318;
+  font-weight: 700;
+  font-size: 0.85rem;
+}
+
+.msg-erro::before {
+  content: "⚠ ";
+}
+
+.alerta-erro {
+  background: #fdf0ee;
+  color: #b42318;
+  border: 1px solid #fecdca;
+  padding: 10px 14px;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.alerta-sucesso {
+  background: #ecfdf3;
+  color: #027a48;
+  border: 1px solid #abefc6;
+  padding: 10px 14px;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.btn-primario {
+  padding: 12px 16px;
+  background: #155eef;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn-primario:disabled {
+  background: #98a2b3;
+  cursor: not-allowed;
+}
+
+.link-rodape {
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+.link-rodape a {
+  color: #155eef;
+  font-weight: 600;
+  text-decoration: none;
+}
