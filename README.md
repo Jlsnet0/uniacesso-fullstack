@@ -7,7 +7,7 @@ Projeto acadêmico desenvolvido no curso de **Análise e Desenvolvimento de Sist
 ## Tecnologias Utilizadas
 
 ### Back-end
-* **Node.js (v26 LTS)** & **Express**
+* **Node.js (v20+ LTS)** & **Express**
 * **MySQL2 (`mysql2/promise`)**
 * **bcrypt** 
 * **JSON Web Token (JWT)** 
@@ -79,8 +79,8 @@ uniacesso-fullstack/
 ### 1. Clonar o repositório
 
 ```bash
-git clone [https://github.com/Jlsnet0/projeto-fullstack.git](https://github.com/Jlsnet0/projeto-fullstack.git)
-cd projeto-fullstack
+git clone https://github.com/Jlsnet0/uniacesso-fullstack.git
+cd uniacesso-fullstack
 ```
 
 ### 2. Subir o banco de dados MySQL (Docker)
