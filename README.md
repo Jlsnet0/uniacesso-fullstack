@@ -37,7 +37,7 @@ Projeto acadêmico desenvolvido no curso de **Análise e Desenvolvimento de Sist
 ## Estrutura do Projeto
 
 ```text
-projeto-fullstack/
+uniacesso-fullstack/
 ├── backend/                  # API REST em Node.js + Express
 │   ├── src/
 │   │   ├── controllers/      # Regras de negócio e tratamento HTTP
